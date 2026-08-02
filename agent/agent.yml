@@ -1,0 +1,9 @@
+panel_url: "ws://localhost:3000/ws/agent"
+token: "vps-48b4236017728d3d5dad005ad11b7f03986e0316"
+agent_id: "vps-1"
+heartbeat_interval: 15
+services:
+  - x-ui
+  - sshd
+  - nginx
+log_dir: "/var/log/vpsguard"

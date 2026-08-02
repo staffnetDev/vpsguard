@@ -1,0 +1,47 @@
+[
+  {
+    "version": "v0.1.5",
+    "date": "2026-08-02",
+    "description": "Seguridad: JWT sin secreto hardcodeado (autogenera y persiste), tokens de agente cifrados en reposo (AES-256-GCM), sin contraseña admin por defecto ni comparación en texto plano"
+  },
+  {
+    "version": "v0.1.4",
+    "date": "2026-08-02",
+    "description": "Recuperación de contraseña vía Telegram (código de un solo uso, 10 min), endpoint de logout que limpia la cookie"
+  },
+  {
+    "version": "v0.1.3",
+    "date": "2026-08-02",
+    "description": "Buscador de servicios encuentra unidades no cargadas, estado enabled correcto, botones de acción coloreados por estado"
+  },
+  {
+    "version": "v0.1.2",
+    "date": "2026-08-02",
+    "description": "Pestaña Xray rediseñada (puertos, conexiones, logs access/error), Service Manager con estado real del servicio y botones por color"
+  },
+  {
+    "version": "v0.1.1",
+    "date": "2026-08-02",
+    "description": "Alertas de Telegram al caer un servicio o VPS (con recuperación), watch list sincronizada panel-agente-bot, alias de servicios entre distros"
+  },
+  {
+    "version": "v0.1.0",
+    "date": "2026-08-01",
+    "description": "Navegación por URL (refresh mantiene sección), Tasks acepta cualquier comando, correcciones de Service Manager y Monitor"
+  },
+  {
+    "version": "v0.3.0",
+    "date": "2026-07-05",
+    "description": "Cookie auth, input validation, panel URL config, install/uninstall script, URL routing, Agent download modal, version history"
+  },
+  {
+    "version": "v0.2.0",
+    "date": "2026-07-04",
+    "description": "2FA, tema dark/light, mejoras firewall UI, WebSocket auth, service manager"
+  },
+  {
+    "version": "v0.1.0-alpha",
+    "date": "2026-07-03",
+    "description": "Release inicial — panel, agente Go, heartbeat, comandos, monitor, Telegram alerts"
+  }
+]

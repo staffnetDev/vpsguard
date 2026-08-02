@@ -1,0 +1,41 @@
+# ── Dependencies ──
+node_modules/
+panel/backend/node_modules/
+panel/frontend/node_modules/
+
+# ── Build output ──
+dist/
+build/
+panel/backend/dist/
+panel/frontend/dist/
+
+# ── Compiled Go agent binaries (built by build.sh) ──
+agent/vpsguard-agent
+agent/vpsguard-agent-linux-amd64
+agent/vpsguard-agent-linux-arm64
+panel/backend/releases/vpsguard-agent
+panel/backend/releases/vpsguard-agent-*
+
+# ── Runtime secrets & data (NEVER commit) ──
+.env
+panel/backend/.env
+panel/backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# ── Logs ──
+*.log
+vpsguard-install.log
+vpsguard-agent-install.log
+
+# ── Editor / OS ──
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# ── Release artifacts ──
+releases/
+*.tar.gz
+*.zip
