@@ -8,6 +8,19 @@ Compuesto por un **agente ligero en Go** que corre en cada VPS y un **panel web*
 
 ---
 
+## Screenshots
+
+![Dashboard](docs/dashboard.jpeg)
+*Dashboard — vista en tiempo real de todos los VPS conectados*
+
+![Service Manager](docs/service-manager.jpeg)
+*Service Manager — gestión de servicios systemd multi-agente con estado real*
+
+![Settings](docs/settings.jpeg)
+*Settings — 2FA, bot de Telegram, URL del panel*
+
+---
+
 ## Características
 
 - **Dashboard en tiempo real** — CPU, RAM, disco, red y uptime de cada VPS vía heartbeat.
